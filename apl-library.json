@@ -1,0 +1,20 @@
+{
+  "name": "adaptix",
+  "package": "",
+  "version": "1.0.0",
+  "title": "مكتبة adaptix للغة APL",
+  "description": "مكتبة adaptix للغة APL. كلمات عربية للغة APL تلف حزمة adaptix.",
+  "entry": "adaptix_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    ""
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "adaptix"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-adaptix"
+}
