@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة adaptix للغة APL
 
 مكتبة adaptix للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `adaptix`.
